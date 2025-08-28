@@ -1,0 +1,12 @@
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:#0e0f12;color:#eef;padding:12px;display:flex;flex-direction:column;align-items:center}
+header{width:100%;max-width:900px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+h1{font-size:18px;margin:0}
+.controls{display:flex;gap:8px;align-items:center}
+.controls select, .controls button{font-size:14px;padding:6px 8px;border-radius:6px;border:1px solid #334}
+main{display:flex;gap:12px;width:100%;max-width:900px}
+canvas{background:#061826;border-radius:8px;display:block}
+aside{width:280px}
+.scoreboard, .highscores, .instructions{background:#092033;padding:10px;border-radius:8px;margin-bottom:10px}
+.highscores ol{padding-left:18px;margin:6px 0}
+button{cursor:pointer}

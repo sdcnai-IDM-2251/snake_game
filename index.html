@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Snake — Walls, Levels & High Scores</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Snake — Walls, Levels & High Scores</h1>
+    <div class="controls">
+      <label>Level:
+        <select id="levelSelect">
+          <option value="1">1 - Easy</option>
+          <option value="2">2 - Medium</option>
+          <option value="3">3 - Hard</option>
+          <option value="4">4 - Maze</option>
+        </select>
+      </label>
+      <button id="startBtn">Start / Restart</button>
+      <button id="pauseBtn">Pause</button>
+    </div>
+  </header>
+
+  <main>
+    <canvas id="game" width="480" height="480"></canvas>
+    <aside>
+      <div class="scoreboard">
+        <p>Score: <span id="score">0</span></p>
+        <p>Speed: <span id="speed">0</span></p>
+        <p>Level: <span id="level">1</span></p>
+      </div>
+      <div class="highscores">
+        <h3>High Scores</h3>
+        <ol id="highList"></ol>
+        <button id="clearScores">Clear High Scores</button>
+      </div>
+      <div class="instructions">
+        <h3>Controls</h3>
+        <p>Arrow keys / WASD to move. Press Pause to pause.</p>
+      </div>
+    </aside>
+  </main>
+
+<script src="snake.js"></script>
+</body>
+</html>
